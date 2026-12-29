@@ -1,3 +1,5 @@
+# UPCL-GRPO will be available soon
+
 # UPCL
 
 ## [NeurIPS2025 Spotlight] Unbiased Prototype Consistency Learning for Multi-Modal and Multi-Task Object Re-Identification
@@ -36,7 +38,7 @@ dataset.
 <img width="988" height="237" alt="image" src="https://github.com/user-attachments/assets/415a80e6-9235-412e-9059-8813db6c448c" />
 
 ### Datasets
-UNIRNT is constructed by merging the training sets of RGBNT201 and RGBNT100 for unified training. It can be downloaded from link: https://pan.baidu.com/s/19ES_yu5sv4N_e_dWMMfAqg?pwd=cmd8 提取码: cmd8. 
+UNIRNT is constructed by merging the training sets of RGBNT201 and RGBNT100 for unified training. 
 
 The test sets should be downloaded separately from the original dataset links. During the testing stage, the trained model is evaluated independently on each dataset.
 - RGBNT201 link: https://drive.google.com/drive/folders/1EscBadX-wMAT56_It5lXY-S3-b5nK1wH
